@@ -2,7 +2,7 @@ If you want to install Appcaster, then see the installation and configuration gu
 
 [[Installation and configuration]]
 
-These are the application-facing URLs:
+These are the application-facing URLs that your applications should use:
 
 [[Sparkle, release notes, and downloads]]
 
