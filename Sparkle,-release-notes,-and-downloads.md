@@ -1,3 +1,11 @@
+## Sparkle feeds
+
+The Sparkle feed URL requires a reference to an application, and a channel:
+
+```
+/apps/:url_slug/:channel_url_slug/appcast.xml
+```
+
 ## Release notes
 
 ### Adding and editing release notes
