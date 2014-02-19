@@ -1,3 +1,7 @@
+If you want to install Appcaster, then see the installation and configuration guide:
+
+[[Installation and configuration]]
+
 These are the application-facing URLs:
 
 [[Sparkle, release notes, and downloads]]
@@ -5,3 +9,4 @@ These are the application-facing URLs:
 For uploading builds, see the API documentation:
 
 [[Build submission API]]
+
