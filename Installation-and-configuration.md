@@ -16,3 +16,7 @@ For production, you will have to set environmental variables.  On Heroku you can
 * `AC_GITHUB_CALLBACK_URL`: Your GitHub application callback URL.
 * `AC_GITHUB_SECRET`: Your GitHub application's secret.
 * `AC_GITHUB_USERS`: A comma-separated list of GitHub usernames that have permission to access the Appcaster administration area.
+
+### Database
+
+You can seed the database by running the `bin/seed` script.
